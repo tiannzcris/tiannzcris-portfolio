@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-LIKAS — Ligao City Evacuation System | Tiannzcris</title>
+  <meta
+    name="description"
+    content="Case study for E-LIKAS (Electronic Ligao Kaligtasan Sistema), a BSIT capstone disaster evacuation management system built in partnership with CSWDO Ligao City."
+  />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+
+  <script src="/js/theme-init.js"></script>
+
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/case-study.css" />
+</head>
+<body>
+  <site-header></site-header>
+
+  <main id="main-content" class="container case-study">
+    <article class="container--narrow">
+      <a href="/#work" class="back-link">
+        <span aria-hidden="true">&larr;</span>
+        <span>Back to all work</span>
+      </a>
+
+      <header class="case-header">
+        <p class="eyebrow">BSIT Capstone · Case Study</p>
+        <h1 class="case-header__title">E-LIKAS — Electronic Ligao Kaligtasan Sistema</h1>
+        <p class="case-header__summary">
+          A disaster evacuation management system built for the residents and disaster response staff of Ligao City, Albay—in partnership with CSWDO Ligao City.
+        </p>
+
+        <dl class="case-meta">
+          <div>
+            <dt>Year</dt>
+            <dd>2026</dd>
+          </div>
+          <div>
+            <dt>Context</dt>
+            <dd>BSIT Capstone<br />IDSC, Ligao City</dd>
+          </div>
+          <div>
+            <dt>Coverage</dt>
+            <dd>55 barangays<br />72 evacuation centers</dd>
+          </div>
+          <div>
+            <dt>Links</dt>
+            <dd class="case-meta__links">
+              <a href="https://e-likasligao.online/" target="_blank" rel="noopener noreferrer">Live site &#8599;</a>
+            </dd>
+          </div>
+        </dl>
+      </header>
+
+      <figure class="case-figure">
+        <div class="case-figure__frame">
+          <img
+            src="/assets/images/projects/e-likas/preview.jpg"
+            alt="E-LIKAS staff login portal featuring Ligao City Hall, Albay and the CSWDO Ligao City partnership notice"
+          />
+        </div>
+        <figcaption>E-LIKAS staff portal built for CSWDO personnel, barangay officials, and administrators.</figcaption>
+      </figure>
+
+      <div class="case-body">
+        <section>
+          <h2>The Problem</h2>
+          <p>
+            During typhoons, flooding, and volcanic activity around Ligao City, residents need clear and current answers fast: which evacuation centers are open, where the nearest safe site is, and what emergency hotlines to call. At the same time, CSWDO and barangay personnel need a shared operational record of centers, evacuee families, relief, and advisories instead of scattered manual updates.
+          </p>
+        </section>
+
+        <section>
+          <h2>How the System Works</h2>
+          <p>
+            E-LIKAS connects three tools around the same citywide evacuation record—built as our BSIT capstone project at <strong>Infotech Development System Colleges</strong> with the guidance and cooperation of <strong>CSWDO Ligao City</strong>:
+          </p>
+          <ul class="case-list">
+            <li>
+              <strong>Public Web Portal &amp; Staff Dashboard:</strong> Residents can browse all 55 barangays and 72 evacuation centers without creating an account, check capacity status (open, nearly full, full, ready, or closed), find the nearest center, and read step-by-step hazard guidance (flood, landslide, and Mayon risk) plus hotlines. CSWDO and barangay staff log in to manage live records.
+            </li>
+            <li>
+              <strong>Offline Desktop Companion App:</strong> Lets field staff register evacuee families even when internet connectivity drops during severe weather, then syncs records back once a connection returns.
+            </li>
+            <li>
+              <strong>Resident Android App (APK):</strong> Provides mobile access to disaster alerts, nearest evacuation centers, hazard maps, and emergency hotlines, caching the last-loaded data offline for reliability.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>Mapping &amp; Data Sources</h2>
+          <p>
+            The interactive evacuation map uses <strong>Leaflet</strong> with custom city basemap tiles served via <strong>Protomaps</strong> (<code>ligao-basemap.pmtiles</code>), alongside <strong>OpenStreetMap</strong> and <strong>Natural Earth</strong> data. Hazard guidance references official information from <strong>MGB</strong> and <strong>PHIVOLCS</strong>.
+          </p>
+        </section>
+
+        <section>
+          <h2>What I Learned From Building It</h2>
+          <ul class="case-list">
+            <li>
+              <strong>Designing for low connectivity matters:</strong> In real local disaster response, assuming stable internet isn't realistic. Separating offline-capable registration and cached resident data made the system genuinely practical.
+            </li>
+            <li>
+              <strong>Two audiences, two interfaces:</strong> Residents should never hit a login wall just to find a safe shelter, while staff still need structured, authenticated access to maintain accurate center counts.
+            </li>
+            <li>
+              <strong>Working with real partner feedback:</strong> Coordinating our capstone scope around CSWDO Ligao City's workflow taught me how much clearer requirements become when you talk to the people who will actually use the system.
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="case-actions">
+        <a href="https://e-likasligao.online/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+          <span>Visit live site</span>
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+        <a href="/#work" class="btn btn--secondary">Back to portfolio</a>
+      </div>
+
+      <nav class="case-next" aria-label="Next case study">
+        <span class="eyebrow">Next Case Study</span>
+        <a href="/projects/zinity-solutions.html" class="case-next__link">
+          Zinity Solutions <span aria-hidden="true">&rarr;</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <site-footer></site-footer>
+
+  <script type="module">
+    import "/js/components/site-header.js";
+    import "/js/components/site-footer.js";
+  </script>
+</body>
+</html>

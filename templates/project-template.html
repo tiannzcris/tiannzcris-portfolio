@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- EDIT HERE: Title and meta description -->
+  <title>Project Title | Tiannzcris</title>
+  <meta name="description" content="One-sentence description of this project." />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+
+  <script src="/js/theme-init.js"></script>
+
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/case-study.css" />
+</head>
+<body>
+  <!--
+    HOW TO USE THIS TEMPLATE:
+    1. Copy this file to /projects/<your-slug>.html
+    2. Put your screenshot inside /assets/images/projects/<your-slug>/preview.png
+    3. Replace every "EDIT HERE" block below.
+    4. Add a matching card inside /js/data/projects.js.
+    (This templates/ folder is ignored by Vercel automatically via .vercelignore.)
+  -->
+  <site-header></site-header>
+
+  <main id="main-content" class="container case-study">
+    <article class="container--narrow">
+      <a href="/#work" class="back-link">
+        <span aria-hidden="true">&larr;</span>
+        <span>Back to all work</span>
+      </a>
+
+      <header class="case-header">
+        <!-- EDIT HERE: Category label, title, and summary -->
+        <p class="eyebrow">Personal Project · Case Study</p>
+        <h1 class="case-header__title">Project Title</h1>
+        <p class="case-header__summary">
+          One short sentence describing what you built and who uses it.
+        </p>
+
+        <dl class="case-meta">
+          <div>
+            <dt>Year</dt>
+            <!-- EDIT HERE -->
+            <dd>2027</dd>
+          </div>
+          <div>
+            <dt>Role</dt>
+            <!-- EDIT HERE -->
+            <dd>Solo Developer</dd>
+          </div>
+          <div>
+            <dt>Stack</dt>
+            <!-- EDIT HERE -->
+            <dd>HTML, CSS,<br />JavaScript</dd>
+          </div>
+          <div>
+            <dt>Links</dt>
+            <dd class="case-meta__links">
+              <!-- EDIT HERE: remove any link you don't have -->
+              <a href="https://example.com/" target="_blank" rel="noopener noreferrer">Live site &#8599;</a>
+              <a href="https://github.com/tiannzcris" target="_blank" rel="noopener noreferrer">Source &#8599;</a>
+            </dd>
+          </div>
+        </dl>
+      </header>
+
+      <figure class="case-figure">
+        <div class="case-figure__frame">
+          <!-- EDIT HERE: Update image path and alt text -->
+          <img
+            src="/assets/images/projects/your-slug/preview.png"
+            alt="Describe what the screenshot shows"
+          />
+        </div>
+        <!-- EDIT HERE: Short caption -->
+        <figcaption>Short caption explaining this screen.</figcaption>
+      </figure>
+
+      <div class="case-body">
+        <section>
+          <h2>The Problem</h2>
+          <!-- EDIT HERE -->
+          <p>Explain in plain words what problem pushed you to build this.</p>
+        </section>
+
+        <section>
+          <h2>What I Built</h2>
+          <!-- EDIT HERE -->
+          <p>Walk through the main features simply.</p>
+        </section>
+
+        <section>
+          <h2>Key Decisions &amp; Tradeoffs</h2>
+          <ul class="case-list">
+            <!-- EDIT HERE -->
+            <li><strong>Decision 1:</strong> Why you chose this approach or database/framework.</li>
+            <li><strong>Tradeoff / Bug:</strong> Something tricky you ran into and how you fixed it.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>What I'd Improve Next</h2>
+          <!-- EDIT HERE -->
+          <p>Be honest about what's still missing or what you'd polish in v2.</p>
+        </section>
+      </div>
+
+      <div class="case-actions">
+        <!-- EDIT HERE -->
+        <a href="https://example.com/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+          <span>Visit live site</span>
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+        <a href="/#work" class="btn btn--secondary">Back to portfolio</a>
+      </div>
+
+      <nav class="case-next" aria-label="Next case study">
+        <span class="eyebrow">Next Case Study</span>
+        <!-- EDIT HERE -->
+        <a href="/projects/e-likas.html" class="case-next__link">
+          E-LIKAS — Ligao City <span aria-hidden="true">&rarr;</span>
+        </a>
+      </nav>
+    </article>
+  </main>
+
+  <site-footer></site-footer>
+
+  <script type="module">
+    import "/js/components/site-header.js";
+    import "/js/components/site-footer.js";
+  </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+/*
+ * tokens.css
+ * ------------------------------------------------------------------
+ * Single place to change colors, fonts, spacing, and container width
+ * for both Light Mode and Dark Mode.
+ */
+
+:root {
+  /* Light mode palette (default) — Warm Editorial paper */
+  --bg: #f6f4ef;
+  --surface: #efece4;
+  --surface-hover: #e8e3d7;
+  --ink: #1c1b18;
+  --muted: #635f56;
+  --border: #dfd9cc;
+  --accent: #a84a28;
+  --accent-hover: #8f3d20;
+  --accent-soft: rgba(168, 74, 40, 0.1);
+  --accent-ink: #fbf9f5;
+  --status: #2e6f40;
+
+  /* Intentional system font stacks (fast, zero external CDN needed) */
+  --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace;
+
+  /* Layout & shape */
+  --max-width: 1020px;
+  --narrow-width: 740px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --transition: 160ms ease;
+}
+
+/* Dark mode palette — Warm Charcoal */
+[data-theme="dark"] {
+  --bg: #161513;
+  --surface: #1f1e1b;
+  --surface-hover: #272521;
+  --ink: #edeae2;
+  --muted: #9e998e;
+  --border: #2e2c27;
+  --accent: #d97745;
+  --accent-hover: #e28859;
+  --accent-soft: rgba(217, 119, 69, 0.14);
+  --accent-ink: #161513;
+  --status: #5ea872;
+}

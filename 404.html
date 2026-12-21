@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | Tiannzcris</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+
+  <script src="/js/theme-init.js"></script>
+
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/case-study.css" />
+</head>
+<body>
+  <site-header></site-header>
+
+  <main id="main-content" class="container not-found">
+    <p class="eyebrow">Error 404</p>
+    <h1 class="not-found__title">This page doesn't exist.</h1>
+    <p class="not-found__text">
+      The link may be outdated or moved. Head back to the homepage to browse my projects and contact details.
+    </p>
+    <div class="not-found__actions">
+      <a href="/" class="btn btn--primary">Back to homepage</a>
+      <a href="/#work" class="btn btn--secondary">View projects</a>
+    </div>
+  </main>
+
+  <site-footer></site-footer>
+
+  <script type="module">
+    import "/js/components/site-header.js";
+    import "/js/components/site-footer.js";
+  </script>
+</body>
+</html>

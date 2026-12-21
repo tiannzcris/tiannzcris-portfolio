@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tiannzcris — BSIT Student &amp; Web Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Tiannzcris, a BSIT student building web and mobile apps with C# (.NET), PHP (Laravel), MERN, Flutter, and plain HTML, CSS, and JavaScript."
+  />
+  <meta property="og:title" content="Tiannzcris — BSIT Student &amp; Web Developer" />
+  <meta
+    property="og:description"
+    content="BSIT student building web and mobile apps while mastering programming fundamentals, networking basics, and software/AI engineering."
+  />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+
+  <!-- Prevent white flash on dark mode -->
+  <script src="/js/theme-init.js"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/base.css" />
+  <link rel="stylesheet" href="/css/layout.css" />
+  <link rel="stylesheet" href="/css/home.css" />
+</head>
+<body>
+  <site-header></site-header>
+
+  <main id="main-content" class="container">
+    <noscript>
+      <p class="inline-noscript">
+        Please enable JavaScript to load the project cards and interactive buttons on this portfolio. You can still browse
+        <a href="/projects/e-likas.html">E-LIKAS</a> and <a href="/projects/zinity-solutions.html">Zinity Solutions</a> directly.
+      </p>
+    </noscript>
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="hero__content">
+        <div class="hero__status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span class="eyebrow" id="hero-status-text">BSIT Student — Open to internships &amp; projects</span>
+        </div>
+
+        <h1 class="hero__title" id="hero-headline">
+          BSIT student building web and mobile apps while mastering the fundamentals.
+        </h1>
+
+        <p class="hero__subtext" id="hero-subtext"></p>
+
+        <div class="hero__actions">
+          <a href="#work" class="btn btn--primary">
+            <span>Selected work</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14M6 13l6 6 6-6"></path>
+            </svg>
+          </a>
+          <button type="button" class="btn btn--secondary" data-copy-email>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span class="copy-label">Copy email</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section id="work" class="home-section section-divider" aria-labelledby="work-heading">
+      <p class="eyebrow">Selected work</p>
+      <h2 class="section-heading" id="work-heading">Live projects &amp; case studies</h2>
+      <p class="section-intro">
+        Real systems I've built and shipped. Open any case study to see what it does, how it's structured, and the live link.
+      </p>
+
+      <div id="projects-list" class="projects-list"></div>
+    </section>
+
+    <!-- About & Stack -->
+    <section id="about" class="home-section section-divider" aria-labelledby="about-heading">
+      <p class="eyebrow">About &amp; Stack</p>
+      <div class="about-grid">
+        <div>
+          <h2 class="section-heading" id="about-heading">
+            Learning the fundamentals first, building real tools along the way.
+          </h2>
+          <div id="about-body" class="about-story__body"></div>
+        </div>
+
+        <aside aria-label="Technical skills and learning roadmap">
+          <div id="skills-list" class="skills-groups"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="home-section" aria-labelledby="contact-heading">
+      <div class="contact-card">
+        <p class="eyebrow">Contact</p>
+        <h2 class="contact-card__title" id="contact-heading">
+          Want to connect or talk about a project or internship?
+        </h2>
+        <p class="contact-card__subtext" id="contact-subtext"></p>
+
+        <div class="contact-card__row">
+          <a id="contact-email-link" href="mailto:hello@zinitysolutions.dev" class="contact-email">
+            hello@zinitysolutions.dev
+          </a>
+
+          <div class="contact-card__actions">
+            <button type="button" class="btn btn--primary" data-copy-email>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <span class="copy-label">Copy email</span>
+            </button>
+            <a id="contact-mailto-btn" href="mailto:hello@zinitysolutions.dev" class="btn btn--secondary">
+              Open mail app
+            </a>
+          </div>
+        </div>
+
+        <div id="contact-socials" class="social-links" aria-label="Social profiles"></div>
+      </div>
+    </section>
+  </main>
+
+  <site-footer></site-footer>
+
+  <script type="module" src="/js/render-home.js"></script>
+</body>
+</html>

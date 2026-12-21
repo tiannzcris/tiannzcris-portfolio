@@ -25,7 +25,7 @@ export const profile = {
   ],
 
   // Replace with your personal email anytime
-  email: "hello@zinitysolutions.dev",
+  email: "cristianponce628@gmail.com",
   contactHeading: "Have a role or project in mind?",
   contactSubtext:
     "Send an email directly or reach out through my links below. I usually reply within a day.",

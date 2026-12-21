@@ -15,7 +15,7 @@ export const projects = [
     slug: "e-likas",
     title: "E-LIKAS — Ligao City Evacuation System",
     year: "2026",
-    category: "BSIT Capstone · Live",
+    category: "Civic System · Live",
     stack: ["Web Portal", "Leaflet & Protomaps", "Desktop Sync App", "Android APK"],
     summary:
       "Disaster evacuation management system built in partnership with CSWDO Ligao City covering 55 barangays and 72 evacuation centers, with a public map portal, offline desktop registrar, and Android resident app.",

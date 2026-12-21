@@ -10,23 +10,23 @@ export const profile = {
   name: "Tiannzcris",
   brand: "Tiannzcris",
   location: "Ligao City, Albay, Philippines",
-  status: "BSIT Student — Open to internships & projects",
+  status: "Philippines — Open to roles & projects",
 
   headline:
-    "BSIT student building web and mobile apps while mastering the fundamentals.",
+    "Software developer building web and mobile apps with strong fundamentals.",
   subtext:
-    "I'm a BSIT student at Infotech Development System Colleges. Through coursework and personal builds, I've worked with C# (.NET), PHP (Laravel), the MERN stack, and Flutter. Even with AI tools around, I focus on understanding how things work under the hood—working toward software engineering, IT networking, or AI.",
+    "I build practical web and mobile software across C# (.NET), PHP (Laravel), the MERN stack, and Flutter. Even with AI tools around, I focus on understanding how systems work under the hood—across software engineering, IT networking, and AI.",
 
   aboutHeading:
-    "Learning the fundamentals first, building real tools along the way.",
+    "Strong fundamentals first, practical systems over hype.",
   aboutParagraphs: [
-    "In school and personal projects, I've had hands-on experience across different stacks—from web apps using Laravel, ASP.NET MVC, and MERN to mobile apps with .NET MAUI and Flutter. I don't claim to be an expert in all of them yet, so I spend my time sharpening the fundamentals in HTML, CSS, JavaScript, C#, PHP, and Python.",
-    "Outside of coding, I'm also studying basic computer networking because I want a well-rounded IT foundation—whether my path leads to software and AI engineering or hands-on IT infrastructure roles like shipboard IT. I'm open to internships, junior roles, and collaborations where I can contribute and keep learning."
+    "I've worked hands-on across multiple stacks—building web systems with Laravel, ASP.NET MVC, and MERN, as well as mobile apps with .NET MAUI and Flutter. Rather than relying on black-box shortcuts, I keep sharpening core fundamentals in HTML, CSS, JavaScript, C#, PHP, and Python.",
+    "Alongside software development, I study computer networking to maintain a solid, well-rounded IT foundation—whether working on web and AI engineering projects or hands-on IT infrastructure roles like shipboard IT. I'm open to software roles, IT opportunities, and client collaborations."
   ],
 
   // Replace with your personal email anytime
   email: "hello@zinitysolutions.dev",
-  contactHeading: "Want to connect or talk about a project or internship?",
+  contactHeading: "Have a role or project in mind?",
   contactSubtext:
     "Send an email directly or reach out through my links below. I usually reply within a day.",
 

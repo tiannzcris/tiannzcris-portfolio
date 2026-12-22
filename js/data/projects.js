@@ -18,7 +18,7 @@ export const projects = [
     category: "Civic System · Live",
     stack: ["Web Portal", "Leaflet & Protomaps", "Desktop Sync App", "Android APK"],
     summary:
-      "Disaster evacuation management system built in partnership with CSWDO Ligao City covering 55 barangays and 72 evacuation centers, with a public map portal, offline desktop registrar, and Android resident app.",
+      "Disaster evacuation management system built in partnership with CSWDO Ligao City, with a public map portal, offline desktop registrar, and Android resident app.",
     image: "/assets/images/projects/e-likas/preview.jpg",
     imageAlt:
       "E-LIKAS staff login page showing Ligao City Hall, Albay and CSWDO Ligao City partnership",
@@ -32,7 +32,7 @@ export const projects = [
     category: "Web Hub & Dev Services · Live",
     stack: ["React", "Vite", "Tailwind CSS", "Vercel"],
     summary:
-      "A services and developer hub I built for clients needing web or mobile apps, BSIT capstone teams looking for architecture and code reviews, and open-source MIT developer skills on GitHub.",
+      "A services and developer hub I built for clients needing web or mobile apps, BSIT capstone teams looking for architecture and code reviews, and open-source MIT skills we use in our projects on GitHub.",
     image: "/assets/images/projects/zinity-solutions/preview.png",
     imageAlt:
       "Zinity Solutions landing page showcasing web, mobile, and open-source developer tools",

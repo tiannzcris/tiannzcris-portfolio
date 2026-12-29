@@ -10,7 +10,8 @@ Pure **HTML, CSS, and JavaScript** portfolio. Zero frameworks, zero build tools,
 | :--- | :--- |
 | Palitan ang pangalan, photo, bio, email, o social links (e.g., LinkedIn) | `js/data/profile.js` + `assets/images/profile/` |
 | Magdagdag o magbawas ng skills / marquee icons | `js/data/skills.js` |
-| Magdagdag ng project card sa homepage | `js/data/projects.js` + ilagay ang screenshot sa `assets/images/projects/<slug>/` |
+| Magdagdag ng project card (homepage + `/projects` archive) | `js/data/projects.js` (`featured: true` para lumabas din sa homepage) + screenshot sa `assets/images/projects/<slug>/` |
+| I-edit ang All Projects archive page | `projects/index.html` at `js/render-projects.js` |
 | Magdagdag ng bagong certificate / award / seminar | `js/data/certificates.js` + ilagay ang image sa `assets/images/certificates/` |
 | Gumawa ng bagong case study page | Copy `templates/project-template.html` → paste sa `projects/<slug>.html` at palitan ang text/images |
 | Mag-update ng navbar o footer sa **lahat** ng pages | `js/components/site-header.js` o `js/components/site-footer.js` |

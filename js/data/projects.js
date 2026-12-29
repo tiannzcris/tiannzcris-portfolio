@@ -13,6 +13,7 @@
 export const projects = [
   {
     slug: "e-likas",
+    featured: true,
     badge: "E",
     title: "E-LIKAS",
     subtitle: "Ligao City Evacuation System",
@@ -30,6 +31,7 @@ export const projects = [
   },
   {
     slug: "zinity-solutions",
+    featured: true,
     badge: "Z",
     title: "Zinity Solutions",
     subtitle: "Web Hub & Dev Services",
@@ -51,6 +53,7 @@ export const projects = [
    * TEMPLATE — copy, uncomment, and fill out for a new project:
    * ,{
    *   slug: "my-new-project",
+   *   featured: true, // Set to false to show only on /projects
    *   badge: "M",
    *   title: "My New Project",
    *   subtitle: "Short Subtitle",

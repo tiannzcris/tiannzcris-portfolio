@@ -30,8 +30,12 @@ function updateArchive() {
       : projects.filter((p) => p.tag === activeCategory);
 
   if (countEl) {
-    const noun = filtered.length === 1 ? "project" : "projects";
-    countEl.textContent = `Showing ${filtered.length} of ${projects.length} ${noun}`;
+    if (projects.length === 1) {
+      countEl.textContent = "Showing 1 project";
+    } else {
+      const noun = filtered.length === 1 ? "project" : "projects";
+      countEl.textContent = `Showing ${filtered.length} of ${projects.length} ${noun}`;
+    }
   }
 
   if (gridEl) {
@@ -48,7 +52,8 @@ function updateArchive() {
   }
 }
 
-if (filtersContainer && categories.length > 1) {
+// Only show filter buttons when there are at least 2 distinct project categories
+if (filtersContainer && categories.length > 2) {
   const pills = categories.map((cat) => {
     const btn = document.createElement("button");
     btn.type = "button";

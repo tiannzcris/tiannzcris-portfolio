@@ -1,4 +1,4 @@
-# Tiannzcris — Personal Portfolio
+# Cristian Ponce — Personal Portfolio
 
 Pure **HTML, CSS, and JavaScript** portfolio. Zero frameworks, zero build tools, zero npm dependencies — ready to deploy straight to **Vercel**.
 
@@ -8,9 +8,10 @@ Pure **HTML, CSS, and JavaScript** portfolio. Zero frameworks, zero build tools,
 
 | Gusto mong i-update | File na bubuksan mo |
 | :--- | :--- |
-| Palitan ang pangalan, bio, email, o social links (e.g., LinkedIn) | `js/data/profile.js` |
-| Magdagdag o magbawas ng skills / tech stack | `js/data/skills.js` |
+| Palitan ang pangalan, photo, bio, email, o social links (e.g., LinkedIn) | `js/data/profile.js` + `assets/images/profile/` |
+| Magdagdag o magbawas ng skills / marquee icons | `js/data/skills.js` |
 | Magdagdag ng project card sa homepage | `js/data/projects.js` + ilagay ang screenshot sa `assets/images/projects/<slug>/` |
+| Magdagdag ng bagong certificate / award / seminar | `js/data/certificates.js` + ilagay ang image sa `assets/images/certificates/` |
 | Gumawa ng bagong case study page | Copy `templates/project-template.html` → paste sa `projects/<slug>.html` at palitan ang text/images |
 | Mag-update ng navbar o footer sa **lahat** ng pages | `js/components/site-header.js` o `js/components/site-footer.js` |
 | Magpalit ng kulay (Light/Dark) o fonts | `css/tokens.css` |

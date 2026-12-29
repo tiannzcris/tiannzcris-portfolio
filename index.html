@@ -3,18 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tiannzcris — Software &amp; Web Developer</title>
+  <title>Cristian Ponce — Web &amp; Software Developer</title>
   <meta
     name="description"
-    content="Portfolio of Tiannzcris, a software developer building web and mobile apps with C# (.NET), PHP (Laravel), MERN, Flutter, and plain HTML, CSS, and JavaScript."
+    content="Portfolio of Cristian Ponce (@tiannzcris), a web and software developer building practical apps with C# (.NET), PHP (Laravel), MERN, Flutter, and plain HTML, CSS, and JavaScript."
   />
-  <meta property="og:title" content="Tiannzcris — Software &amp; Web Developer" />
+  <meta property="og:title" content="Cristian Ponce — Web &amp; Software Developer" />
   <meta
     property="og:description"
-    content="Software developer building web and mobile apps with strong fundamentals across software engineering, IT networking, and AI."
+    content="Web and software developer building practical applications for real-world use across software development, IT networking, and AI."
   />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="/assets/favicon/favicon.svg" />
+
+  <!-- Balanced modern fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
 
   <!-- Prevent white flash on dark mode -->
   <script src="/js/theme-init.js"></script>
@@ -31,7 +39,7 @@
   <main id="main-content" class="container">
     <noscript>
       <p class="inline-noscript">
-        Please enable JavaScript to load the project cards and interactive buttons on this portfolio. You can still browse
+        Please enable JavaScript to load the project cards, certificates, and interactive buttons on this portfolio. You can still browse
         <a href="/projects/e-likas.html">E-LIKAS</a> and <a href="/projects/zinity-solutions.html">Zinity Solutions</a> directly.
       </p>
     </noscript>
@@ -41,18 +49,18 @@
       <div class="hero__content">
         <div class="hero__status">
           <span class="status-dot" aria-hidden="true"></span>
-          <span class="eyebrow" id="hero-status-text">Philippines — Open to roles &amp; projects</span>
+          <span class="eyebrow" id="hero-status-text">Philippines — Open to roles &amp; collaborations</span>
         </div>
 
         <h1 class="hero__title" id="hero-headline">
-          Software developer building web and mobile apps with strong fundamentals.
+          Web &amp; software developer building practical applications for real-world use.
         </h1>
 
         <p class="hero__subtext" id="hero-subtext"></p>
 
         <div class="hero__actions">
-          <a href="#work" class="btn btn--primary">
-            <span>Selected work</span>
+          <a href="#projects" class="btn btn--primary">
+            <span>View Projects</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M12 5v14M6 13l6 6 6-6"></path>
             </svg>
@@ -73,36 +81,61 @@
       <div class="marquee" id="tech-marquee"></div>
     </section>
 
-    <!-- Selected Work -->
-    <section id="work" class="home-section section-divider" aria-labelledby="work-heading">
-      <p class="eyebrow">Selected work</p>
-      <h2 class="section-heading" id="work-heading">Live projects &amp; case studies</h2>
+    <!-- Projects -->
+    <section id="projects" class="home-section section-divider" aria-labelledby="projects-heading">
+      <p class="eyebrow">Portfolio</p>
+      <h2 class="section-heading" id="projects-heading">Projects</h2>
       <p class="section-intro">
-        Real systems I've built and shipped. Open any case study to see what it does, how it's structured, and the live link.
+        Real systems I've built and deployed. Open any card to read the full case study or visit the live site.
       </p>
 
-      <div id="projects-list" class="projects-list"></div>
+      <div id="projects-list" class="projects-grid"></div>
     </section>
 
-    <!-- About & Stack -->
+    <!-- About (with Portrait + Story + Skills) -->
     <section id="about" class="home-section section-divider" aria-labelledby="about-heading">
-      <p class="eyebrow">About &amp; Stack</p>
-      <div class="about-grid">
+      <p class="eyebrow">About</p>
+      <div class="about-profile">
+        <figure class="portrait-card">
+          <div class="portrait-card__frame">
+            <img
+              id="about-portrait-img"
+              src="/assets/images/profile/cristian-ponce.jpg"
+              alt="Cristian Ponce wearing a black suit and tie"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <figcaption class="portrait-card__caption" id="about-portrait-caption">
+            Cristian Ponce · Philippines
+          </figcaption>
+        </figure>
+
         <div>
-          <h2 class="section-heading" id="about-heading">
-            Strong fundamentals first, practical systems over hype.
-          </h2>
+          <h2 class="section-heading" id="about-heading">Behind the code</h2>
           <div id="about-body" class="about-story__body"></div>
         </div>
+      </div>
 
-        <aside aria-label="Technical skills and learning roadmap">
-          <div id="skills-list" class="skills-groups"></div>
-        </aside>
+      <div class="skills-block">
+        <h3 class="eyebrow">Skills &amp; Tools</h3>
+        <div id="skills-list" class="skills-groups"></div>
       </div>
     </section>
 
+    <!-- Certificates & Recognition -->
+    <section id="certificates" class="home-section section-divider" aria-labelledby="certificates-heading">
+      <p class="eyebrow">Credentials</p>
+      <h2 class="section-heading" id="certificates-heading">Certificates &amp; Recognition</h2>
+      <p class="section-intro">
+        Awards, code camps, and IT seminars I've completed. Click any pill to view the full certificate.
+      </p>
+
+      <div id="certificates-list" class="cert-list"></div>
+    </section>
+
     <!-- Contact -->
-    <section id="contact" class="home-section" aria-labelledby="contact-heading">
+    <section id="contact" class="home-section section-divider" aria-labelledby="contact-heading">
       <div class="contact-card">
         <p class="eyebrow">Contact</p>
         <h2 class="contact-card__title" id="contact-heading">
@@ -133,6 +166,28 @@
       </div>
     </section>
   </main>
+
+  <!-- Certificate Lightbox Modal -->
+  <dialog id="cert-modal" class="cert-modal" aria-labelledby="cert-modal-title">
+    <div class="cert-modal__header">
+      <h3 class="cert-modal__title" id="cert-modal-title">Certificate</h3>
+      <button
+        type="button"
+        id="cert-modal-close"
+        class="cert-modal__close"
+        aria-label="Close certificate preview"
+      >
+        &times;
+      </button>
+    </div>
+    <div class="cert-modal__body">
+      <img id="cert-modal-img" src="" alt="" />
+    </div>
+    <div class="cert-modal__footer">
+      <p class="cert-modal__meta" id="cert-modal-meta"></p>
+      <p id="cert-modal-details"></p>
+    </div>
+  </dialog>
 
   <site-footer></site-footer>
 

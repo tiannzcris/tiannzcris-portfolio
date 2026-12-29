@@ -8,6 +8,7 @@
 :root {
   /* Light mode palette (default) — Warm Editorial paper */
   --bg: #f6f4ef;
+  --card-bg: #fcfbf8;
   --surface: #efece4;
   --surface-hover: #e8e3d7;
   --ink: #1c1b18;
@@ -18,18 +19,22 @@
   --accent-soft: rgba(168, 74, 40, 0.1);
   --accent-ink: #fbf9f5;
   --status: #2e6f40;
+  --live-bg: rgba(46, 111, 64, 0.12);
+  --live-ink: #245c34;
   --header-bg: rgba(246, 244, 239, 0.88);
+  --shadow-card-hover: 0 10px 28px rgba(28, 27, 24, 0.08);
 
-  /* Intentional system font stacks (fast, zero external CDN needed) */
-  --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-mono: ui-monospace, "Cascadia Code", "SFMono-Regular", Menlo, Consolas, monospace;
+  /* Balanced modern typography (Google Fonts + safe system fallbacks) */
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", Consolas, monospace;
 
   /* Layout & shape */
   --max-width: 1020px;
   --narrow-width: 740px;
   --radius-sm: 6px;
   --radius-md: 10px;
+  --radius-lg: 14px;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
   --transition: 160ms ease;
 }
@@ -37,6 +42,7 @@
 /* Dark mode palette — Warm Charcoal */
 [data-theme="dark"] {
   --bg: #161513;
+  --card-bg: #1c1b18;
   --surface: #1f1e1b;
   --surface-hover: #272521;
   --ink: #edeae2;
@@ -47,5 +53,8 @@
   --accent-soft: rgba(217, 119, 69, 0.14);
   --accent-ink: #161513;
   --status: #5ea872;
+  --live-bg: rgba(94, 168, 114, 0.16);
+  --live-ink: #7bc890;
   --header-bg: rgba(22, 21, 19, 0.88);
+  --shadow-card-hover: 0 10px 28px rgba(0, 0, 0, 0.34);
 }

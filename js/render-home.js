@@ -8,7 +8,7 @@
 import "/js/components/site-header.js";
 import "/js/components/site-footer.js";
 import { profile } from "/js/data/profile.js";
-import { skillGroups } from "/js/data/skills.js";
+import { skillGroups, marqueeTech } from "/js/data/skills.js";
 import { projects } from "/js/data/projects.js";
 import { initCopyEmailButtons } from "/js/copy-email.js";
 
@@ -175,7 +175,50 @@ function renderSkills() {
   container.replaceChildren(...groups);
 }
 
+function renderTechMarquee() {
+  const container = document.getElementById("tech-marquee");
+  if (!container || !marqueeTech.length) return;
+
+  const track = document.createElement("div");
+  track.className = "marquee__track";
+
+  function buildGroup(isDuplicate) {
+    const group = document.createElement("div");
+    group.className = "marquee__group";
+    if (isDuplicate) {
+      group.setAttribute("aria-hidden", "true");
+    }
+
+    marqueeTech.forEach((tech) => {
+      const item = document.createElement("div");
+      item.className = "marquee-item";
+
+      const img = document.createElement("img");
+      img.className = "marquee-item__icon";
+      img.src = tech.icon;
+      img.alt = "";
+      img.width = 18;
+      img.height = 18;
+      img.loading = "lazy";
+      img.decoding = "async";
+      img.addEventListener("error", () => img.remove(), { once: true });
+
+      const label = document.createElement("span");
+      label.textContent = tech.name;
+
+      item.append(img, label);
+      group.appendChild(item);
+    });
+
+    return group;
+  }
+
+  track.append(buildGroup(false), buildGroup(true));
+  container.replaceChildren(track);
+}
+
 renderProfile();
+renderTechMarquee();
 renderProjects();
 renderSkills();
 initCopyEmailButtons(profile.email);

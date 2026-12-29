@@ -18,6 +18,7 @@
   --accent-soft: rgba(168, 74, 40, 0.1);
   --accent-ink: #fbf9f5;
   --status: #2e6f40;
+  --header-bg: rgba(246, 244, 239, 0.88);
 
   /* Intentional system font stacks (fast, zero external CDN needed) */
   --font-serif: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
@@ -46,4 +47,5 @@
   --accent-soft: rgba(217, 119, 69, 0.14);
   --accent-ink: #161513;
   --status: #5ea872;
+  --header-bg: rgba(22, 21, 19, 0.88);
 }

@@ -4,13 +4,23 @@
  * Shared styles for <site-header> and <site-footer> across all pages.
  */
 
-site-header,
+site-header {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
 site-footer {
   display: block;
 }
 
 .site-header {
-  padding-top: 1.5rem;
+  background-color: var(--header-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  transition: background-color 200ms ease, border-color 200ms ease;
 }
 
 .site-header__inner {
@@ -18,8 +28,7 @@ site-footer {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding-bottom: 1rem;
-  border-bottom: 1px solid var(--border);
+  padding-block: 0.85rem;
 }
 
 .site-brand {

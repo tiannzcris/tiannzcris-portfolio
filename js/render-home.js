@@ -132,12 +132,16 @@ function renderTechMarquee() {
   container.replaceChildren(track);
 }
 
+const MAX_FEATURED_PROJECTS = 4;
+
 function renderProjects() {
   const grid = document.getElementById("projects-list");
   if (!grid) return;
 
-  // Show only featured projects on the homepage (everything lives on /projects)
-  const featured = projects.filter((project) => project.featured !== false);
+  // Show up to 4 featured projects on the homepage (everything lives on /projects)
+  const featured = projects
+    .filter((project) => project.featured !== false)
+    .slice(0, MAX_FEATURED_PROJECTS);
   grid.replaceChildren(...featured.map(createProjectCard));
 }
 

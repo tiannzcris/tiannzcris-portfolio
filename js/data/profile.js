@@ -17,11 +17,11 @@ export const profile = {
 
   headline: "Web & software developer building practical applications.",
   subtext:
-    "I'm Cristian Ponce, a developer building web and mobile applications across the technologies I work with and continue to learn. I focus on strengthening my fundamentals, picking up new tools quickly, and exploring software, networking, and AI.",
+    "I'm Cristian Ponce, a developer building web and mobile applications across the technologies I work with and continue to learn. I focus on strengthening my fundamentals, learning new tools along the way, and exploring software, networking, and AI.",
 
   aboutHeading: "About me",
   aboutParagraphs: [
-    "I enjoy building web and mobile applications and taking the time to understand how things actually work, not just getting them to run. I'm still growing as a developer, but I learn fast, adapt well to new tools and workflows, and welcome feedback.",
+    "I enjoy building web and mobile applications and taking the time to understand how things actually work, not just getting them to run. I'm still growing as a developer, and I'm willing to learn more on the job, adapt to new tools and workflows, and take feedback well.",
     "Aside from software development, I'm studying computer networking to build a wider IT background. I'm open to junior developer roles, IT positions, or project collaborations where I can contribute and keep improving."
   ],
 

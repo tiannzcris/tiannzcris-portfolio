@@ -15,7 +15,7 @@ export const skillGroups = [
   {
     group: "Frameworks & UI",
     items: [
-      "ASP.NET MVC",
+      "ASP.NET Core MVC",
       ".NET MAUI",
       "Laravel",
       "React",

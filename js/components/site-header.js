@@ -18,9 +18,9 @@ class SiteHeader extends HTMLElement {
             <a href="/" class="site-brand">${this.escapeText(profile.brand)}</a>
             <nav class="site-nav" aria-label="Primary navigation">
               <a href="/#projects" class="site-nav__link">Projects</a>
-              <a href="/#about" class="site-nav__link">About</a>
               <a href="/#experience" class="site-nav__link">Experience</a>
               <a href="/#certificates" class="site-nav__link">Certificates</a>
+              <a href="/#about" class="site-nav__link">About</a>
               <a href="/#contact" class="site-nav__link">Contact</a>
               <button
                 type="button"

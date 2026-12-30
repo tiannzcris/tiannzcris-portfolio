@@ -21,7 +21,7 @@ export const profile = {
 
   aboutHeading: "About me",
   aboutParagraphs: [
-    "I work across web and mobile projects using tools like HTML, CSS, JavaScript, C#, PHP, and Python. I don't claim to know everything yet, so I spend most of my time building real projects and learning how things fit together under the hood.",
+    "I build web and mobile applications with a focus on keeping code simple and easy to maintain. I don't claim to know everything yet, so I spend most of my time working on real projects and learning how systems fit together under the hood.",
     "Outside of writing code, I also study computer networking so I can handle both software development and hands-on IT work. If you have a project, a junior role, or an IT position where I can help, feel free to reach out."
   ],
 

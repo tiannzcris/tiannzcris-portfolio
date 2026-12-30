@@ -17,12 +17,12 @@ export const profile = {
 
   headline: "Web & software developer building practical applications.",
   subtext:
-    "I'm Cristian Ponce, a developer building web and mobile applications across the technologies I work with and continue to learn. I focus on writing clear, maintainable code and understanding how systems work end to end, from software and networking to AI.",
+    "I'm Cristian Ponce, a developer building web and mobile applications across the technologies I work with and continue to learn. I focus on strengthening my fundamentals, picking up new tools quickly, and exploring software, networking, and AI.",
 
   aboutHeading: "About me",
   aboutParagraphs: [
-    "I build web and mobile applications with a focus on keeping code simple and easy to maintain. I don't claim to know everything yet, so I spend most of my time working on real projects and learning how systems fit together under the hood.",
-    "Outside of writing code, I also study computer networking so I can handle both software development and hands-on IT work. If you have a project, a junior role, or an IT position where I can help, feel free to reach out."
+    "I enjoy building web and mobile applications and taking the time to understand how things actually work, not just getting them to run. I'm still growing as a developer, but I learn fast, adapt well to new tools and workflows, and welcome feedback.",
+    "Aside from software development, I'm studying computer networking to build a wider IT background. I'm open to junior developer roles, IT positions, or project collaborations where I can contribute and keep improving."
   ],
 
   email: "cristianponce628@gmail.com",

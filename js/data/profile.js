@@ -44,5 +44,5 @@ export const profile = {
     // ,{ label: "LinkedIn", url: "https://www.linkedin.com/in/your-username/" }
   ],
 
-  footerNote: "HTML, CSS & JavaScript"
+  footerNote: "Built with HTML, CSS & JavaScript"
 };

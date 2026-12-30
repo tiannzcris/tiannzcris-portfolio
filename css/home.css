@@ -623,6 +623,116 @@
   color: var(--muted);
 }
 
+/* Experience timeline */
+.experience-list {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+  margin-top: 1.65rem;
+  padding-left: 1.5rem;
+}
+
+.experience-list::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0.45rem;
+  bottom: 0.25rem;
+  width: 1.5px;
+  background-color: var(--border);
+}
+
+.experience-item {
+  position: relative;
+}
+
+.experience-item::before {
+  content: "";
+  position: absolute;
+  left: -1.5rem;
+  top: 0.42rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--muted);
+  box-shadow: 0 0 0 4px var(--bg);
+}
+
+.experience-item--current::before {
+  background-color: var(--accent);
+}
+
+.experience-item__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.experience-item__heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.5rem;
+  font-size: 0.98rem;
+  line-height: 1.4;
+}
+
+.experience-item__role {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.experience-item__org {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.pill--now {
+  background-color: var(--accent-soft);
+  color: var(--accent);
+}
+
+.experience-item__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  color: var(--muted);
+  text-decoration: none;
+  transition: color var(--transition), background-color var(--transition);
+}
+
+.experience-item__link:hover {
+  color: var(--accent);
+  background-color: var(--surface);
+}
+
+.experience-item__link svg {
+  width: 15px;
+  height: 15px;
+}
+
+.experience-item__meta {
+  margin-top: 0.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.experience-item__summary {
+  margin-top: 0.5rem;
+  max-width: 650px;
+  font-size: 0.92rem;
+  line-height: 1.62;
+  color: var(--muted);
+}
+
 /* Certificates & Recognition pills (reference-inspired) */
 .cert-list {
   display: flex;

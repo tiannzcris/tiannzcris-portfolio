@@ -10,6 +10,7 @@ import "/js/components/site-footer.js";
 import { profile } from "/js/data/profile.js";
 import { skillGroups, marqueeTech } from "/js/data/skills.js";
 import { projects } from "/js/data/projects.js";
+import { experiences } from "/js/data/experience.js";
 import { certificates } from "/js/data/certificates.js";
 import { createProjectCard } from "/js/components/project-card.js";
 import { initCopyEmailButtons } from "/js/copy-email.js";
@@ -168,6 +169,78 @@ function renderSkills() {
   container.replaceChildren(...groups);
 }
 
+function renderExperience() {
+  const container = document.getElementById("experience-list");
+  if (!container || !experiences.length) return;
+
+  const items = experiences.map((item) => {
+    const li = document.createElement("div");
+    li.className = item.current
+      ? "experience-item experience-item--current"
+      : "experience-item";
+
+    const top = document.createElement("div");
+    top.className = "experience-item__top";
+
+    const heading = document.createElement("div");
+    heading.className = "experience-item__heading";
+
+    const role = document.createElement("span");
+    role.className = "experience-item__role";
+    role.textContent = item.role;
+
+    const org = document.createElement("span");
+    org.className = "experience-item__org";
+    org.textContent = `at ${item.organization}`;
+
+    heading.append(role, org);
+
+    if (item.current) {
+      const nowPill = document.createElement("span");
+      nowPill.className = "pill pill--now";
+      nowPill.textContent = "Now";
+      heading.appendChild(nowPill);
+    }
+
+    top.appendChild(heading);
+
+    if (item.link) {
+      const extLink = document.createElement("a");
+      extLink.className = "experience-item__link";
+      extLink.href = item.link;
+      extLink.target = "_blank";
+      extLink.rel = "noopener noreferrer";
+      extLink.setAttribute("aria-label", `Visit ${item.organization}`);
+      extLink.title = "Visit site";
+      extLink.appendChild(
+        createSvgIcon([
+          ["path", { d: "M15 3h6v6" }],
+          ["path", { d: "M10 14 21 3" }],
+          ["path", { d: "M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" }]
+        ])
+      );
+      top.appendChild(extLink);
+    }
+
+    const meta = document.createElement("p");
+    meta.className = "experience-item__meta";
+    meta.textContent = item.type ? `${item.period} · ${item.type}` : item.period;
+
+    li.append(top, meta);
+
+    if (item.summary) {
+      const summary = document.createElement("p");
+      summary.className = "experience-item__summary";
+      summary.textContent = item.summary;
+      li.appendChild(summary);
+    }
+
+    return li;
+  });
+
+  container.replaceChildren(...items);
+}
+
 function renderCertificates() {
   const container = document.getElementById("certificates-list");
   const modal = document.getElementById("cert-modal");
@@ -249,5 +322,6 @@ renderProfile();
 renderTechMarquee();
 renderProjects();
 renderSkills();
+renderExperience();
 renderCertificates();
 initCopyEmailButtons(profile.email);

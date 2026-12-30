@@ -12,6 +12,7 @@ Pure **HTML, CSS, and JavaScript** portfolio. Zero frameworks, zero build tools,
 | Magdagdag o magbawas ng skills / marquee icons | `js/data/skills.js` |
 | Magdagdag ng project card (homepage + `/projects` archive) | `js/data/projects.js` (`featured: true` para lumabas din sa homepage) + screenshot sa `assets/images/projects/<slug>/` |
 | I-edit ang All Projects archive page | `projects/index.html` at `js/render-projects.js` |
+| Magdagdag ng OJT / work role sa Experience timeline | `js/data/experience.js` (ilagay ang pinakabago sa pinakataas) |
 | Magdagdag ng bagong certificate / award / seminar | `js/data/certificates.js` + ilagay ang image sa `assets/images/certificates/` |
 | Gumawa ng bagong case study page | Copy `templates/project-template.html` → paste sa `projects/<slug>.html` at palitan ang text/images |
 | Mag-update ng navbar o footer sa **lahat** ng pages | `js/components/site-header.js` o `js/components/site-footer.js` |

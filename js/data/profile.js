@@ -13,23 +13,22 @@ export const profile = {
   photoAlt: "Cristian Ponce wearing a black suit and tie",
   photoCaption: "Cristian Ponce · Philippines",
   location: "Philippines",
-  status: "Philippines — Open to roles & collaborations",
+  status: "Philippines · Open to work",
 
-  headline:
-    "Web & software developer building practical applications for real-world use.",
+  headline: "Web & software developer building practical applications.",
   subtext:
-    "I'm Cristian Ponce, a developer working across C# (.NET), PHP (Laravel), the MERN stack, and Flutter. I focus on writing clear, maintainable code and continuously learning how systems work end to end—across software development, IT networking, and AI.",
+    "I'm Cristian Ponce, a developer building web and mobile applications across the technologies I work with and continue to learn. I focus on writing clear, maintainable code and understanding how systems work end to end, from software and networking to AI.",
 
-  aboutHeading: "Behind the code",
+  aboutHeading: "About me",
   aboutParagraphs: [
-    "I've built web and mobile projects across several stacks—including Laravel, ASP.NET MVC, MERN, .NET MAUI, and Flutter. I'm still learning and refining my craft every day, focusing on clean structure and readable code in HTML, CSS, JavaScript, C#, PHP, and Python.",
-    "Alongside software development, I'm building my foundation in computer networking so I can stay adaptable across both software/AI engineering and hands-on IT infrastructure roles. I'm open to developer roles, IT opportunities, and meaningful collaborations."
+    "I work across web and mobile projects using tools like HTML, CSS, JavaScript, C#, PHP, and Python. I don't claim to know everything yet, so I spend most of my time building real projects and learning how things fit together under the hood.",
+    "Outside of writing code, I also study computer networking so I can handle both software development and hands-on IT work. If you have a project, a junior role, or an IT position where I can help, feel free to reach out."
   ],
 
   email: "cristianponce628@gmail.com",
-  contactHeading: "Have a role or project in mind?",
+  contactHeading: "Get in touch",
   contactSubtext:
-    "Send an email directly or reach out through my links below. I usually reply within a day.",
+    "You can email me directly or reach out through any of the links below.",
 
   socials: [
     { label: "GitHub", url: "https://github.com/tiannzcris" },
@@ -45,5 +44,5 @@ export const profile = {
     // ,{ label: "LinkedIn", url: "https://www.linkedin.com/in/your-username/" }
   ],
 
-  footerNote: "Built with plain HTML, CSS & JS"
+  footerNote: "HTML, CSS & JavaScript"
 };

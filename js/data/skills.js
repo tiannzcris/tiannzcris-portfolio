@@ -9,16 +9,17 @@
 
 export const skillGroups = [
   {
-    group: "Core & Daily Practice",
+    group: "Languages",
     items: ["HTML", "CSS", "JavaScript", "Python", "C#", "PHP"]
   },
   {
-    group: "Web & Mobile (Project Experience)",
+    group: "Frameworks & UI",
     items: [
       "ASP.NET MVC",
       ".NET MAUI",
       "Laravel",
-      "React & Node.js (MERN)",
+      "React",
+      "Node.js",
       "Flutter",
       "Tailwind CSS",
       "Bootstrap"
@@ -26,20 +27,15 @@ export const skillGroups = [
   },
   {
     group: "Databases",
-    items: [
-      "MySQL",
-      "Microsoft SQL Server (MS SQL)",
-      "MongoDB",
-      "Supabase (PostgreSQL)"
-    ]
+    items: ["MySQL", "MS SQL Server", "MongoDB", "PostgreSQL (Supabase)"]
   },
   {
-    group: "IT & Roadmap",
+    group: "Tools & IT",
     items: [
-      "Networking Basics",
       "Git & GitHub",
-      "Vercel Deployment",
-      "Software & AI Engineering Fundamentals"
+      "Vercel",
+      "Networking Basics",
+      "AI & Automation Basics"
     ]
   }
 ];

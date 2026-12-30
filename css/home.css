@@ -61,7 +61,7 @@
 }
 
 .section-heading {
-  margin-top: 0.35rem;
+  margin-top: 0;
   font-family: var(--font-display);
   font-size: clamp(1.45rem, 2.8vw, 1.9rem);
   font-weight: 600;
@@ -473,7 +473,7 @@
 }
 
 .archive-title {
-  margin-top: 0.35rem;
+  margin-top: 0;
   font-family: var(--font-display);
   font-size: clamp(1.9rem, 4.5vw, 2.75rem);
   font-weight: 700;
@@ -529,7 +529,7 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: 2rem;
-  margin-top: 1.25rem;
+  margin-top: 0;
   align-items: start;
 }
 
@@ -802,7 +802,7 @@
 }
 
 .contact-card__title {
-  margin-top: 0.45rem;
+  margin-top: 0;
   font-family: var(--font-display);
   font-size: clamp(1.45rem, 2.8vw, 1.95rem);
   font-weight: 600;

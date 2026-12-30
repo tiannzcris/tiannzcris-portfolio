@@ -18,7 +18,7 @@ export const certificates = [
     issuer:
       "Infotech Development Systems Colleges, Inc. — College of Information Technology",
     details:
-      "Awarded Champion during IT Days 2025 (Theme: 3Cs: Cybersecurity, Community, and Camaraderie).",
+      "Won Champion in the Web Development Competition during IT Days 2025.",
     image: "/assets/images/certificates/web-dev-champion-2025.jpg"
   },
   {
@@ -30,7 +30,7 @@ export const certificates = [
     issuer:
       "DEVCON Legazpi, Sui & Infotech Development Systems Colleges, Inc.",
     details:
-      "Completed hands-on code camp focused on software development and blockchain technology.",
+      "Completed a hands-on code camp on software development and blockchain basics.",
     image: "/assets/images/certificates/devcon-sui-codecamp-2026.jpg"
   },
   {
@@ -41,7 +41,7 @@ export const certificates = [
     type: "Certificate of Recognition",
     issuer: "Infotech Development Systems Colleges, Inc. — CITO",
     details:
-      "3rd Place recognition during IT Days 2026 (Theme: LEVEL IT UP: Advancing Knowledge, Competence and Collaboration).",
+      "Placed 3rd in the Image Editing Competition during IT Days 2026.",
     image: "/assets/images/certificates/image-editing-3rd-2026.jpg"
   },
   {
@@ -52,7 +52,7 @@ export const certificates = [
     type: "Certificate of Participation",
     issuer: "Infotech Development Systems Colleges, Inc. & PSITE Region V",
     details:
-      "IT Seminar on Future of Cloud Computing: Exploring Emerging Trends and Spearheading the Future of Web Services.",
+      "Attended an IT seminar on cloud computing trends and web services.",
     image: "/assets/images/certificates/cloud-computing-seminar-2024.jpg"
   },
   {
@@ -63,7 +63,7 @@ export const certificates = [
     type: "Certificate of Participation",
     issuer: "Infotech Development Systems Colleges, Inc. — IT Department",
     details:
-      "IT Seminar covering Animation & Application Development Best Practices Tools and Character Animation & Motion Capture.",
+      "Attended an IT seminar on animation tools, app development, and motion capture.",
     image: "/assets/images/certificates/animation-appdev-seminar-2024.jpg"
   }
 
